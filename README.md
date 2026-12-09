@@ -4,7 +4,7 @@
 
 ### **AI Manager · Data Scientist · GenAI & ML Consultant**
 
-*Leading production GenAI, RAG, NLP, Forecasting, and Decision Science systems at scale (~6 years experience).*
+*Leading production GenAI, RAG, NLP, Forecasting, and Decision Science systems at scale (6+ years experience).*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shekhs.github.io%2Fits__me-18d26e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shekhs.github.io/its_me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrss/)
@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I am an **AI Manager and Data Scientist** with **~6 years of experience** turning complex business problems into scalable, measurable Machine Learning and Generative AI products. Across enterprise leadership at **Walmart**, independent **AI/ML consulting**, and data stream engineering at **Deloitte**, I specialize in taking models from research and experimentation all the way to high-reliability cloud production.
+I am an **AI Manager and Data Scientist** with **6+ years of experience** turning complex business problems into scalable, measurable Machine Learning and Generative AI products. Across enterprise leadership at **Walmart**, independent **AI/ML consulting**, and data stream engineering at **Deloitte**, I specialize in taking models from research and experimentation all the way to high-reliability cloud production.
 
 - 🔭 **Currently:** **AI Manager at Walmart**, leading a team delivering enterprise-scale RAG semantic search, document intelligence, and fine-tuned LLM platforms.
 - 🧠 **Consulting:** **Independent AI & Data Science Consultant** (2020–Present), advising organizations on LLM architectures, RAG pipelines, document intelligence, prompt optimization, and ML strategy.
